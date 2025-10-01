@@ -1,0 +1,57 @@
+// - Application
+"continue" = "Continue";
+"terms_of_use" = "Terms of Use";
+"restore" = "Restore";
+"privacy_policy" = "Privacy Policy";
+"skip" = "Skip";
+"or" = "or";
+"number" = "Number";
+"name" = "Name";
+"settings" = "Settings";
+"copy" = "Copy";
+"and" = "and";
+"share_data" = "Share your data";
+"name" = "NAME";
+"number" = "NUMBER";
+
+// - Locator
+"write_code_ph" = "Write a share code";
+
+// - All
+"weekly" = "Weekly";
+"monthly" = "Monthly";
+"yearly" = "Yearly";
+"trial" = "Free trial is enabled";
+
+// - Main
+"main_contacts" = "Get from contacts";
+"main_draft" = "All data you enter is secure and confidential";
+"main_phone_number_ph" = "Write a phone number";
+
+// - Settings
+"settings_name_ph" = "Write your name";
+"settings_phone_number_ph" = "Write your phone";
+"settings_get" = "Get a share code";
+"settings_draft" = "By tapping the Share your data button, you grant app users with your phone number and unique share code permission to view your current location. Rest assured, all information is kept secure and confidential.";
+
+// - Done
+"done_subtitle" = "Monitor exact location with the code";
+"done_find" = "Find Location";
+
+// - Paywall
+"paywall_title" = "Get All Features\nWith Premium Access";
+"paywall_subtitle_default" = "Take premium features & locate people\nwith phone number, for $8.99 per week";
+"paywall_subtitle_trial" = "Take premium features & locate people\n%@ %@ free trial, then %@ per %@";
+"paywall_subtitle" = "Take premium features & locate people\nwith phone number, for %@ per %@";
+
+// - Onb
+"onb_title_0" = "Observe The Movement\nIn Real Time Capability";
+"onb_title_1" = "Set The Location\nBy Phone Number";
+"onb_title_2" = "Follow Your Child's\nMovements On The Map";
+"onb_title_3" = "Track Location Of\nYour Partner Anytime";
+
+"onb_subtitle_0" = "With our app and special share code, this\nis possible whenever & anytime you want";
+"onb_subtitle_1" = "If you would like to see where a\nperson is, use the phone number";
+"onb_subtitle_2" = "To have peace of mind you can know\nwhere your child is & keep an eye on them";
+"onb_subtitle_3" = "Get to know where’s your loved ones\nanytime and anywhere to be calmer";
+
